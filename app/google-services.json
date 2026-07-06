@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131505074426",
+    "project_id": "nurse-management-d6f27",
+    "storage_bucket": "nurse-management-d6f27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131505074426:android:9908da577ef335f4e39943",
+        "android_client_info": {
+          "package_name": "com.eid.nursemanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjGcBBwuT7QO1lDxmL4U14fTR2E9ioAeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,37 @@
+<!-- item_note.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/cell_border"> <!-- يمكنك استخدام حدود بسيطة -->
+
+    <TextView
+        android:id="@+id/noteTitleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="عنوان الملاحظة"
+        android:fontFamily="@font/tajawal_extrabold"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#297045"/>
+
+    <TextView
+        android:id="@+id/noteDetailsTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="تفاصيل الملاحظة هنا..."
+        android:fontFamily="@font/tajawal_bold"
+        android:layout_marginTop="4dp"
+        android:textSize="14sp"/>
+
+    <TextView
+        android:id="@+id/noteDateTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="20-07-2025 10:30 ص"
+        android:layout_marginTop="8dp"
+        android:textSize="12sp"
+        android:textColor="#297045"/>
+</LinearLayout>

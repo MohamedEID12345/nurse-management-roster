@@ -1,0 +1,7 @@
+<!-- res/drawable/day_text_color_selector.xml -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- State when the view is selected -->
+    <item android:state_selected="true" android:color="@android:color/white"/>
+    <!-- Default, non-selected state -->
+    <item android:color="@android:color/black"/>
+</selector>

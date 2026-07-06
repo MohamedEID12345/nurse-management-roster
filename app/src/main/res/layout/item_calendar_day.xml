@@ -1,0 +1,10 @@
+<!-- res/layout/item_calendar_day.xml -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dayTextView"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:gravity="center"
+    android:background="@drawable/day_selector"
+    android:textColor="@drawable/day_text_color_selector"
+    android:textSize="16sp"
+    android:textStyle="bold" />

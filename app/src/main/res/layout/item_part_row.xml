@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/partNameTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="اسم الجزئية"
+            android:fontFamily="@font/tajawal_extrabold"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#dc3525" />
+
+        <!-- START: النص الجديد لصاحب الجزئية -->
+        <TextView
+            android:id="@+id/partOwnerTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="السبب: فلان"
+            android:fontFamily="@font/tajawal_bold"
+            android:textSize="16sp"
+            android:textColor="@android:color/black" />
+        <!-- END: النص الجديد لصاحب الجزئية -->
+
+        <TextView
+            android:id="@+id/partHoursTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="عدد الساعات: 8"
+            android:fontFamily="@font/tajawal_extrabold"
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

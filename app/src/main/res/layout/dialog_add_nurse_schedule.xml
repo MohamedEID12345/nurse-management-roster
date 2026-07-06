@@ -1,0 +1,65 @@
+<!-- res/layout/dialog_add_nurse_schedule.xml -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/dialogNurseNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="اسم الممرض"
+            android:fontFamily="@font/tajawal_extrabold"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/hoursPerShiftInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="عدد الساعات في الشيفت"
+            android:fontFamily="@font/tajawal_extrabold"
+            android:inputType="number" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="حدد أيام العمل في هذا الشهر:"
+            android:fontFamily="@font/tajawal_extrabold"
+            android:textStyle="bold" />
+
+        <!-- رؤوس أيام الأسبوع -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/default_color"
+            android:weightSum="7">
+            <TextView style="@style/CalendarHeader" android:text="س" android:textColor="@color/white"/>
+            <TextView style="@style/CalendarHeader" android:text="ح" android:textColor="@color/white"/>
+            <TextView style="@style/CalendarHeader" android:text="ن" android:textColor="@color/white"/>
+            <TextView style="@style/CalendarHeader" android:text="ث" android:textColor="@color/white"/>
+            <TextView style="@style/CalendarHeader" android:text="ر" android:textColor="@color/white"/>
+            <TextView style="@style/CalendarHeader" android:text="خ" android:textColor="@color/white"/>
+            <TextView style="@style/CalendarHeader" android:text="ج" android:textColor="@color/white"/>
+        </LinearLayout>
+
+        <!-- شبكة عرض أيام الشهر -->
+        <GridView
+            android:id="@+id/daysGridView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:numColumns="7"
+            android:verticalSpacing="4dp"
+            android:horizontalSpacing="4dp"
+            android:gravity="center"/>
+
+    </LinearLayout>
+</ScrollView>
